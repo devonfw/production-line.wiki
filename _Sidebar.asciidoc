@@ -7,7 +7,7 @@
 *** link:devon4node-pl[devon4node Template]
 *** link:from-existing-devonfw[From existing devonfw Template]
 ** Utility Templates
-*** link:inialize-instance[Initialize Instance Template]
+*** link:initialize-instance[Initialize Instance Template]
 *** link:install-sonar-plugin[Install SonarQube Plugin Template]
 *** link:docker-configuration[Docker Configuration Template]
 *** link:openshift-configuration[OpenShift Configuration Example]

@@ -30,7 +30,7 @@ This repository contains a collection of templates that can be used inside a Pro
 
 == Utility Templates
 
-- link:inialize-instance[Initialize Instance Template]
+- link:initialize-instance[Initialize Instance Template]
 - link:install-sonar-plugin[Install SonarQube Plugin Template]
 - link:docker-configuration[Docker Configuration Template]
 - link:openshift-configuration[OpenShift Configuration Example]
@@ -45,4 +45,4 @@ This repository contains a collection of templates that can be used inside a Pro
 
 == Troubleshooting
 
-- link:troutbleshoot[Troubleshooting]
+- link:troubleshoot[Troubleshooting]
